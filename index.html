@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/syyles.css" />
+  </head>
+  <body>
+    <div class="topnav">
+      <a class="active" href="#home">Home</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+      <a href="#about">About</a>
+    </div>
+
+    <form id="form">
+      <input
+        class="name"
+        type="text"
+        name="name"
+        placeholder="mashina nomi"
+        required
+      />
+      <textarea
+        type="text"
+        name="description"
+        placeholder="mashina uchun izoh"
+        required
+      ></textarea>
+      <button class="add">qoshish</button>
+    </form>
+    <h3 id="loader">Loading . . .</h3>
+    <ul id="container"></ul>
+    <ul id="toastContainer"></ul>
+
+    <template id="carTemplate">
+      <div class="wrapper">
+        <li class="style">
+          <h2></h2>
+          <p class="trim"></p>
+          <p class="generation"></p>
+          <p class="year"></p>
+          <p class="colorname"></p>
+          <p class="category"></p>
+          <p class="maxSpeed"></p>
+          <p class="acceleration"></p>
+          <p class="fuelType"></p>
+          <p class="country"></p>
+          <p class="description"></p>
+          <p class="id"></p>
+          <button class="js-delete">delete</button>
+        </li>
+      </div>
+    </template>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
